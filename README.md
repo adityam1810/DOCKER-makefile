@@ -194,6 +194,7 @@ Windows-specific logic is currently included as a placeholder in the `BUILD` tar
 Users running the project through WSL can use the Linux workflow.
 
 ---
+<img width="1366" height="768" alt="Screenshot (339)" src="https://github.com/user-attachments/assets/d2b5376e-ecc4-4eaf-b786-7a616c6742f0" />
 
 ## 🎯 Purpose of This Project
 
